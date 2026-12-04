@@ -200,8 +200,9 @@ def main():
     #     frente dele. Seguro remover: nada que o CI/correcao leem mora em
     #     exams/ (contrato/rubrica/track.json na raiz, suites em tests/public
     #     e scripts/), o validar-exams so roda no template e o tamper T3
-    #     protege scripts//.github//docs/ (exams/ nunca entra). Idempotente:
-    #     re-runs e o polling encontram exams/ ja ausente.
+    #     protege scripts/, .github/ e os dois documentos fixos de docs/
+    #     (exams/ nunca entra). Idempotente: re-runs e o polling encontram
+    #     exams/ ja ausente.
     exams_dir = os.path.join(BASE, "exams")
     if os.path.isdir(exams_dir):
         shutil.rmtree(exams_dir)
@@ -209,8 +210,9 @@ def main():
 
     # 4c) LIMPEZA de itens do TEMPLATE que nao fazem sentido no repo do aluno.
     #     So tocamos caminhos FORA dos protegidos pelo tamper T3 (scripts/,
-    #     .github/, docs/ sao comparados com o template — nunca os tocamos
-    #     aqui). CHANGELOG.md e o historico do SISTEMA de provas: no repo do
+    #     .github/, docs/REGRAS.md e docs/TRACKS.md sao comparados com o
+    #     template — nunca os tocamos aqui). CHANGELOG.md e o historico do
+    #     SISTEMA de provas: no repo do
     #     aluno e ruido e convida a confusao ("meu repo tem changelog de que?").
     for nome in ("CHANGELOG.md",):
         alvo = os.path.join(BASE, nome)

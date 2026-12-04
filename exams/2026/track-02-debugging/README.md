@@ -75,9 +75,11 @@ só espelha o arquivo:
 - **Os testes escondidos podem cobrar todo o processo de gestão do SDLC da
   sua entrega** — organização, higiene de código, segredos no repo, linters
   genéricos da linguagem. Entregue como se fosse para produção.
-- **Não altere** `scripts/`, `.github/` ou `docs/` (conferido contra o
-  template) nem `track.json`/`contrato.json`/`rubrica.json`/`ENUNCIADO.md`
-  depois da aplicação (conferido contra o commit de aplicação) — prova zerada.
+- **Não altere** `scripts/`, `.github/`, `docs/REGRAS.md` ou `docs/TRACKS.md`
+  (conferido contra o template) nem
+  `track.json`/`contrato.json`/`rubrica.json`/`ENUNCIADO.md` depois da
+  aplicação (conferido contra o commit de aplicação) — prova zerada. Outros
+  arquivos em `docs/` podem ser criados e editados normalmente.
 
 > [!WARNING]
 > O enunciado contém **um exemplo propositalmente inconsistente** com o

@@ -46,10 +46,11 @@
 
 ## Zeramento automático (o CI falha com "prova zerada")
 
-- Alterar `scripts/`, `.github/` ou `docs/` (conferido contra o template
-  remoto), ou alterar `track.json`/`contrato.json`/`rubrica.json` depois da
-  aplicação (conferido contra o commit de aplicação — nem o lockfile nem o
-  contrato são editáveis pelo aluno);
+- Alterar `scripts/`, `.github/`, `docs/REGRAS.md` ou `docs/TRACKS.md`
+  (conferido contra o template remoto), ou alterar
+  `track.json`/`contrato.json`/`rubrica.json` depois da aplicação (conferido
+  contra o commit de aplicação — nem o lockfile nem o contrato são editáveis
+  pelo aluno). Criar ou editar **outros arquivos** em `docs/` é permitido;
 - Cópia de repositório de outro aluno (`.prova/id` não confere com o nome do
   repo);
 - Violação de restrição específica da carreira (ex.: implementação completa em

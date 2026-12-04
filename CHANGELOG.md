@@ -8,6 +8,22 @@ Todas as mudanças notáveis do sistema de provas da Escola de TI
 > em prova real. As turmas que exercitaram o sistema até aqui usaram-no como
 > aula teste (prova dummy "Hello World").
 
+## [1.6.1] — 2026-12-04
+
+### Corrigido
+
+- **Arquivos do aluno em `docs/` não são mais confundidos com adulteração do
+  template**: o tamper-check T3 agora protege exatamente `docs/REGRAS.md` e
+  `docs/TRACKS.md`, em vez da pasta inteira. Criar ou editar os demais
+  arquivos de `docs/` é permitido, como já orientavam os enunciados das tracks
+  de especificação e da recuperação individual. Alterar ou remover os dois
+  documentos protegidos continua zerando a prova.
+- Regras comuns e READMEs das tracks foram alinhados à proteção por arquivo.
+
+> ⚠️ **Operação:** repositórios já gerados mantêm a cópia anterior dos scripts;
+> a publicação desta correção no template não atualiza automaticamente provas
+> em andamento.
+
 ## [1.6.0] — 2026-11-24
 
 ### Adicionado

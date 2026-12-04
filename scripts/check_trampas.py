@@ -24,7 +24,7 @@ from variante import pasta_do_ano  # noqa: E402
 # So o que o overlay do ano NUNCA toca entra aqui — contrato/rubrica/tests
 # vivem na raiz pos-aplicacao e sao protegidos pela procedencia do commit de
 # aplicacao, nao pela comparacao com o template.
-PROTECTED = ["scripts", ".github", "docs"]
+PROTECTED = ["scripts", ".github", "docs/REGRAS.md", "docs/TRACKS.md"]
 REPO = os.environ.get("REPO_SLUG") or os.path.basename(BASE)
 
 alerts, fatal = [], []

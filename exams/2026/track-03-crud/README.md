@@ -78,7 +78,7 @@ com os valores assim:
 | `variante/` | Os seus parâmetros |
 | `FONTES.md` | Sua declaração de consultas (rastreabilidade) |
 | `ALUNO.md` | Sua identidade (nome/RA) |
-| `scripts/`, `.github/`, `docs/` | **Esqueleto do sistema — NÃO altere** (tamper-check zera a prova) |
+| `scripts/`, `.github/`, `docs/REGRAS.md`, `docs/TRACKS.md` | **Esqueleto do sistema — NÃO altere** (tamper-check zera a prova) |
 | `teacher.json` | Gerado automaticamente quando você fecha a issue (entrega) |
 
 ## Regras
@@ -95,9 +95,10 @@ com os valores assim:
 - **Os testes escondidos podem cobrar todo o processo de gestão do SDLC da
   sua entrega** — organização, higiene de código, segredos no repo, linters
   genéricos da sua linguagem. Entregue como se fosse para produção.
-- **Não altere** `scripts/`, `.github/` ou `docs/` (conferido contra o
-  template) nem `track.json`/`contrato.json`/`rubrica.json` depois da
-  aplicação (conferido contra o commit de aplicação) — prova zerada.
+- **Não altere** `scripts/`, `.github/`, `docs/REGRAS.md` ou `docs/TRACKS.md`
+  (conferido contra o template) nem `track.json`/`contrato.json`/`rubrica.json`
+  depois da aplicação (conferido contra o commit de aplicação) — prova zerada.
+  Outros arquivos em `docs/` podem ser criados e editados normalmente.
 - **Vermelho no job de testes NÃO é quebra do sistema** — é o feedback normal
   da correção: a nota sai mesmo assim (comentário na issue + Summary), junto
   com o que falhou. Corrija e rode `/auto-correcao` de novo.

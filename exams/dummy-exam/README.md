@@ -60,7 +60,7 @@ colega não funciona. A **fonte única** é o arquivo `variante/params.json`
 | `variante/` | Os seus parâmetros |
 | `FONTES.md` | Sua declaração de consultas (rastreabilidade) |
 | `ALUNO.md` | Sua identidade (nome/RA) |
-| `scripts/`, `.github/`, `docs/` | **Esqueleto do sistema — NÃO altere** (tamper-check zera a prova) |
+| `scripts/`, `.github/`, `docs/REGRAS.md`, `docs/TRACKS.md` | **Esqueleto do sistema — NÃO altere** (tamper-check zera a prova) |
 | `teacher.json` | Gerado automaticamente quando você fecha a issue (entrega) |
 
 ## Regras da prova-teste
@@ -74,9 +74,10 @@ colega não funciona. A **fonte única** é o arquivo `variante/params.json`
 - **IA como agente é proibida** (IA que edita arquivos ou executa comandos no
   seu lugar → nota 0, plágio). IA como consulta, com a conversa pública e
   registrada em `FONTES.md`, é permitida.
-- **Não altere** `scripts/`, `.github/` ou `docs/` (conferido contra o
-  template) nem `track.json`/`contrato.json`/`rubrica.json` depois da
-  aplicação (conferido contra o commit de aplicação) — prova zerada.
+- **Não altere** `scripts/`, `.github/`, `docs/REGRAS.md` ou `docs/TRACKS.md`
+  (conferido contra o template) nem `track.json`/`contrato.json`/`rubrica.json`
+  depois da aplicação (conferido contra o commit de aplicação) — prova zerada.
+  Outros arquivos em `docs/` podem ser criados e editados normalmente.
 - **Vermelho no job de testes NÃO é quebra do sistema** — é o feedback
   normal da correção: a nota sai mesmo assim (comentário na issue + Summary),
   junto com o que falhou. Corrija e rode `/auto-correcao` de novo.
